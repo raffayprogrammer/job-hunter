@@ -1,0 +1,41 @@
+{
+  "_about": "What jobs to collect. Claude writes profile.json from your answers when you run /job-hunt; you can also copy this file to profile.json and edit it. Lists are plain words, not regex. In title_keywords a * stands for up to 3 words, so 'AI * engineer' also matches 'AI Systems Engineer'.",
+
+  "timezone": "Asia/Karachi",
+  "home_country": "Pakistan",
+  "home_cities": ["Lahore", "Karachi", "Islamabad"],
+  "home_aliases": ["Rawalpindi", "Peshawar", "Faisalabad", "Multan"],
+
+  "work_modes": ["remote", "onsite"],
+  "remote_scope": "worldwide",
+
+  "search_phrases": ["AI automation", "automation engineer", "AI engineer", "n8n", "CRM specialist", "GTM engineer"],
+  "title_keywords": [
+    "automation", "AI engineer", "AI * engineer", "AI developer", "LLM engineer", "machine learning engineer",
+    "CRM", "HubSpot", "GTM engineer", "RevOps", "revenue operations", "marketing automation", "workflow", "integration engineer"
+  ],
+  "related_keywords": ["AI", "machine learning", "LLM", "solutions engineer"],
+  "tools": ["n8n", "Zapier", "Make.com", "GoHighLevel", "UiPath", "Power Automate", "Workato"],
+  "exclude_title_words": [
+    "test automation", "automation test", "QA", "SDET", "tester", "quality assurance", "PLC", "SCADA", "HVAC",
+    "industrial", "building automation", "controls engineer", "electrical", "mechanical", "manufacturing", "warehouse",
+    "robotics", "technician", "account executive", "sales development", "SDR", "BDR"
+  ],
+  "skip_senior": true,
+  "strict_titles": true,
+  "one_job_per_company": true,
+
+  "open_regions": ["Asia", "APAC", "EMEA", "Middle East", "MENA", "South Asia", "GMT+5", "UTC+5"],
+  "check_regions": ["Europe", "EU", "Germany", "Netherlands", "Poland", "Portugal", "Spain", "Estonia", "UAE", "Dubai", "Saudi Arabia", "Qatar", "Singapore", "Malaysia", "Australia"],
+  "exclude_countries": ["India"],
+
+  "linkedin": {
+    "enabled": true,
+    "remote_search_countries": ["United Arab Emirates", "United Kingdom", "United States", "Germany", "Canada"],
+    "post_queries": ["hiring AI automation", "hiring n8n", "hiring AI engineer", "hiring CRM specialist"],
+    "onsite_post_queries": ["hiring Lahore AI engineer", "hiring Karachi automation", "hiring Islamabad AI engineer"],
+    "max_job_pages_per_run": 30,
+    "max_applicants": 100,
+    "max_company_size": 0
+  }
+}

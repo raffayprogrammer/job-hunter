@@ -1,0 +1,22 @@
+{
+  "name": "job-hunter-linkedin-runner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only LinkedIn job and hiring-post search for job-hunter. Uses your own signed-in LinkedIn in a dedicated Chrome profile.",
+  "scripts": {
+    "build": "tsc -p .",
+    "login": "npm run build && node dist/login.js",
+    "jobs": "npm run build && node dist/jobs.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "puppeteer-core": "^25.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

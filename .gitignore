@@ -1,0 +1,16 @@
+# Personal: your search profile, results and seen-job memory
+profile.json
+daily/
+data/
+
+# LinkedIn runner: your signed-in Chrome profile and local settings
+linkedin-runner/browser-profile/
+linkedin-runner/.env
+linkedin-runner/node_modules/
+linkedin-runner/dist/
+
+__pycache__/
+*.pyc
+*.bak*
+*.log
+.claude/settings.local.json
